@@ -4,7 +4,7 @@ export const TIMELINE = [
   ["Nov 2018 — Jan 2019","PHP Consultant","USESI.com"],
   ["Jan 2017 — Oct 2018","PHP Development Lead","Apparel Business Systems"],
   ["Jul — Dec 2016","Linux & Raspberry Pi Guru","Solid Innovations, LLC"],
-  ["Jan — Mar 2016","Development Lead","RevHealth"],
+  ["Jan — Mar 2016","Node.js Consultant","RevHealth"],
   ["Jun — Aug 2015","PHP Development Consultant","Nickelfish"],
   ["Oct 2014 — Feb 2015","PHP Developer","Kaplan University"],
   ["Jun — Oct 2014","PHP Lead","University of Minnesota"],
