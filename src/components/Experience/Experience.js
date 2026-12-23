@@ -1,0 +1,4 @@
+import React,{useState} from "react";
+import {TIMELINE} from "../../data/experience";
+import TimelineItem from "./TimelineItem";
+export default function Experience(){const [showAll,setShowAll]=useState(false);const rows=showAll?TIMELINE:TIMELINE.slice(0,6);return(<section id="experience"><div className="sec-head"><h2>Experience</h2></div><p className="sec-sub">From 50-client web shops in 2000 to leading development teams and running my own consultancy today.</p><div className="timeline">{rows.map(([when,role,org])=>(<TimelineItem key={when+org} when={when} role={role} org={org}/>))}<div className="more-row"><button className="btn" onClick={()=>setShowAll(!showAll)} aria-expanded={showAll}>{showAll?"Show fewer roles":"Show full history (17 roles, back to 2000)"}</button></div></div></section>);}
