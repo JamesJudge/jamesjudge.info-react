@@ -2,7 +2,7 @@ export const APPS = [
   { 
     status:"Development in progress", title:"Real Estate Listings App",
     body:"A TypeScript + Next.js real estate listings app with public side and admin section that uses Sign in with Google, Firebase Authentication, Object Storage for static data storage and Firebase Functions for backend logic and database operations.",
-    link: 'https://property-search-d3738.web.app/',
+    link: 'https://property-search--property-search-d3738.us-east4.hosted.app/',
     github: 'https://github.com/JamesJudge/property-search',
   },
   { 
