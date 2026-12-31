@@ -16,8 +16,7 @@ export default function SampleApps(){
                 Firebase free tier for NextJS apps. 
                 This portfolio itself is the first 
                 piece: a React front end, statically 
-                hosted. The apps below are coming 
-                soon.
+                hosted. 
             </p>
             <div className="apps">
                 {APPS.map((a)=>(
