@@ -1,13 +1,13 @@
 export const APPS = [
   { 
     status:"Development in progress", title:"Real Estate Listings App",
-    body:"A TypeScript + Next.js real estate listings app with public side and admin section that uses Sign in with Google, Firebase Authentication, Object Storage for static data storage and Firebase Functions for backend logic and database operations.",
+    body:"A TypeScript + Next.js real estate listings app with public side and admin section that uses Sign in with Google, Firebase Authentication, Object Storage for static data storage and Firebase Functions for backend logic and database operations. Contact me for admin login. Feel free to create a basic user account.",
     link: 'https://property-search--property-search-d3738.us-east4.hosted.app/',
     github: 'https://github.com/JamesJudge/property-search',
   },
   { 
     status:"Development in progress", title:"Customer Project Billing App",
-    body:"A React JS front end  Typescript back end Firebase app for managing customer projects and billing that uses Firebase Authentication, Firebase App Hosting and Firebase Functions for backend logic and database operations.",
+    body:"A React JS front end  Typescript back end Firebase app for managing customer projects and billing that uses Firebase Authentication, Firebase App Hosting and Firebase Functions for backend logic and database operations. Contact me for test account creation.",
     link: 'https://customer-project-billing--customer-billing-1f396.us-east4.hosted.app/',
     github: 'https://github.com/JamesJudge/customer_project_billing',
   },
